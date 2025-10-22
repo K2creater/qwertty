@@ -1,0 +1,125 @@
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  h2, h3 {
+    color: #2c3e50;
+    text-align: center;
+  }
+  #container {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    margin-bottom: 20px;
+  }
+  input[type="text"], input[type="date"], input[type="time"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* Important for padding to work well */
+  }
+  button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 5px;
+  }
+  button:hover {
+    background-color: #2980b9;
+  }
+  #delete-selected {
+    background-color: #e74c3c;
+  }
+  #delete-selected:hover {
+    background-color: #c0392b;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+  }
+  #todo-list li {
+    display: flex;
+    align-items: center;
+    padding: 12px 8px;
+    border-bottom: 1px solid #eee;
+  }
+  #todo-list li:last-child {
+    border-bottom: none;
+  }
+  .task-text {
+    flex-grow: 1;
+    margin: 0 10px;
+  }
+  .remove {
+    color: #e74c3c;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 5px;
+  }
+  .remove:hover {
+    color: #c0392b;
+  }
+
+  /* This is the alarm highlight */
+  .highlight {
+    background-color: #fcf8e3;
+    font-weight: bold;
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0% { background-color: #fcf8e3; }
+    50% { background-color: #f7e1b5; }
+    100% { background-color: #fcf8e3; }
+  }
+
+  /* History Panel */
+  #history-panel {
+    display: none; /* Hidden by default */
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 25px;
+    margin-top: 10px;
+  }
+  #history-list, #calendar-list {
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    padding: 10px;
+    border-radius: 4px;
+    background: #fafafa;
+  }
+  #history-list li, #calendar-list li {
+    padding: 5px;
+    font-size: 0.9em;
+    border-bottom: 1px dashed #ddd;
+  }
+  #clear-history {
+    background-color: #95a5a6;
+    margin-top: 15px;
+  }
+  #clear-history:hover {
+    background-color: #7f8c8d;
+  }
+
+  /* FIX 4: Fixed typo in link */
+
+    
